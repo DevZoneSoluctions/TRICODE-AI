@@ -67,6 +67,10 @@ function MemberAvatar({ member, isCeo = false }) {
   const [hasError, setHasError] = useState(false);
   const photoUrl = member.image || `/images/team/${member.id}.jpg`;
 
+  useEffect(() => {
+    setHasError(false);
+  }, [photoUrl]);
+
   // Role-based icon mapping for members without photos
   const roleIconMap = {
     "sufyan": <Megaphone className="w-10 h-10 sm:w-12 sm:h-12 text-white drop-shadow-lg" />,
@@ -208,6 +212,9 @@ export default function Team() {
     teamMembers.find(m => m.id === "salman"),
     teamMembers.find(m => m.id === "bisma"),
     teamMembers.find(m => m.id === "sufyan"), // Sufyan yahan add hoga
+    teamMembers.find(m => m.id === "abdullah"),
+    teamMembers.find(m => m.id === "asma"),
+    teamMembers.find(m => m.id === "bushra"),
   ].filter(Boolean); // Filter boolean taake undefined error na aaye
 
   const values = [

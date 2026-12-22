@@ -1,3 +1,8 @@
+import abdullahImg from "../assets/team/abdullah.jpg";
+import adeebaImg from "../assets/team/adeeba.jpg";
+import asmaImg from "../assets/team/asma.jpg";
+import bushraImg from "../assets/team/bushra.jpg";
+
 export const siteConfig = {
   name: "TRICODE AI Technologies",
   shortName: "TRICODE",
@@ -346,7 +351,7 @@ export const teamMembers = [
     isLeader: false,
     bio: "Core backend engineer specializing in scalable microservices, secure REST/GraphQL APIs, database modeling, and high-concurrency server pipelines.",
     skills: ["Python", "FastAPI", "Node.js", "PostgreSQL", "System Architecture"],
-    image: "/images/team/adeeba.png",
+    image: adeebaImg,
     objectPosition: "center 20%",
     initials: "AI",
     gradient: "from-[#0284C7] to-[#2563EB]",
@@ -422,6 +427,48 @@ export const teamMembers = [
     initials: "SF",
     gradient: "from-[#F59E0B] to-[#EF4444]",
     social: { linkedin: "#", github: "#", email: "sufyan@tricode.ai" }
+  },
+  {
+    id: "abdullah",
+    name: "M Abdullah Khalid",
+    role: "Marketing",
+    department: "Growth & Brand Strategy",
+    isLeader: false,
+    bio: "Creative marketing specialist focused on brand growth, digital outreach, and audience engagement to strengthen TRICODE's market presence.",
+    skills: ["Digital Marketing", "Brand Strategy", "Social Media Marketing", "Lead Generation"],
+    image: abdullahImg,
+    objectPosition: "center 15%",
+    initials: "AK",
+    gradient: "from-[#0EA5E9] to-[#6366F1]",
+    social: { linkedin: "#", github: "#", email: "abdullah@tricode.ai" }
+  },
+  {
+    id: "asma",
+    name: "Asma Azam",
+    role: "Marketing",
+    department: "Growth & Brand Strategy",
+    isLeader: false,
+    bio: "Strategic marketing specialist driving brand growth, digital campaigns, and audience engagement to expand TRICODE's reach.",
+    skills: ["Digital Marketing", "Brand Strategy", "Social Media Marketing", "Lead Generation"],
+    image: asmaImg,
+    objectPosition: "center 20%",
+    initials: "AA",
+    gradient: "from-[#EC4899] to-[#8B5CF6]",
+    social: { linkedin: "#", github: "#", email: "asma@tricode.ai" }
+  },
+  {
+    id: "bushra",
+    name: "Bushra Rasheed",
+    role: "Marketing",
+    department: "Growth & Brand Strategy",
+    isLeader: false,
+    bio: "Results-focused marketing specialist supporting digital outreach, content positioning, and client engagement for TRICODE.",
+    skills: ["Digital Marketing", "Content Strategy", "Social Media Marketing", "Brand Growth"],
+    image: bushraImg,
+    objectPosition: "center 20%",
+    initials: "BR",
+    gradient: "from-[#06B6D4] to-[#3B82F6]",
+    social: { linkedin: "#", github: "#", email: "bushra@tricode.ai" }
   }
 ];
 

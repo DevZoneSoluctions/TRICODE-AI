@@ -19,6 +19,9 @@ dist-ssr
 server/.env
 server/.env.*
 
+# Lockfile
+package-lock.json
+
 # Legacy local Express server directory
 server/
 
