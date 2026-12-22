@@ -164,28 +164,28 @@ function TeamCard({ member, index }) {
           
           <div className="absolute bottom-0 inset-x-0 h-1/3 bg-gradient-to-t from-black/60 to-transparent pointer-events-none" />
 
-          <div className="absolute top-4 right-4 flex flex-col gap-2 opacity-0 translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 z-20">
+          <div className="absolute top-3 right-3 sm:top-4 sm:right-4 flex flex-col gap-2 opacity-0 translate-x-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 z-20">
             {member.linkedin && (
-              <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-white hover:bg-[#00D2FF] hover:border-[#00D2FF] transition-colors shadow-sm">
-                <LinkedinIcon size={16} />
+              <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-white hover:bg-[#00D2FF] hover:border-[#00D2FF] transition-colors shadow-sm">
+                <LinkedinIcon size={15} />
               </a>
             )}
             {member.github && (
-              <a href={member.github} target="_blank" rel="noopener noreferrer" className="w-9 h-9 rounded-full bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-white hover:bg-[#00D2FF] hover:border-[#00D2FF] transition-colors shadow-sm">
-                <GithubIcon size={16} />
+              <a href={member.github} target="_blank" rel="noopener noreferrer" className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-white hover:bg-[#00D2FF] hover:border-[#00D2FF] transition-colors shadow-sm">
+                <GithubIcon size={15} />
               </a>
             )}
-            <a href={`mailto:${member.email || "tricodeaitechnologies@gmail.com"}`} className="w-9 h-9 rounded-full bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-white hover:bg-[#00D2FF] hover:border-[#00D2FF] transition-colors shadow-sm">
-              <Mail className="w-4 h-4" />
+            <a href={`mailto:${member.email || "tricodeaitechnologies@gmail.com"}`} className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-white hover:bg-[#00D2FF] hover:border-[#00D2FF] transition-colors shadow-sm">
+              <Mail className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </a>
           </div>
 
-          <div className="absolute bottom-4 inset-x-4 p-4 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300 z-20">
-            <div className="inline-block px-2.5 py-0.5 rounded-md bg-[#00D2FF]/20 border border-[#00D2FF]/30 mb-2">
-              <span className="text-[9px] font-bold tracking-widest text-white uppercase">{member.department || "ENGINEERING"}</span>
+          <div className="absolute bottom-3 inset-x-3 sm:bottom-4 sm:inset-x-4 p-3 sm:p-4 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 shadow-lg transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300 z-20">
+            <div className="inline-block px-2 py-0.5 rounded-md bg-[#00D2FF]/20 border border-[#00D2FF]/30 mb-1.5 sm:mb-2 max-w-full">
+              <span className="text-[9px] font-bold tracking-wider sm:tracking-widest text-white uppercase truncate block">{member.department || "ENGINEERING"}</span>
             </div>
-            <h4 className="font-heading font-extrabold text-xl text-white leading-tight drop-shadow-sm">{member.name}</h4>
-            <p className="text-xs text-white/90 font-medium mt-0.5 drop-shadow-sm">{member.role}</p>
+            <h4 className="font-heading font-extrabold text-lg sm:text-xl text-white leading-tight drop-shadow-sm truncate">{member.name}</h4>
+            <p className="text-xs text-white/90 font-medium mt-0.5 drop-shadow-sm truncate">{member.role}</p>
           </div>
         </div>
       </motion.div>
@@ -228,27 +228,27 @@ export default function Team() {
     <div className="bg-[#F8FAFC] min-h-screen overflow-x-hidden">
       
       {/* 1. HERO SECTION */}
-      <section className="relative pt-40 pb-24 bg-gradient-to-b from-white to-[#F8FAFC] border-b border-[#E2E8F0] overflow-hidden">
+      <section className="relative pt-28 pb-16 sm:pt-36 sm:pb-20 lg:pt-40 lg:pb-24 bg-gradient-to-b from-white to-[#F8FAFC] border-b border-[#E2E8F0] overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:40px_40px] pointer-events-none" />
         <div className="absolute top-0 right-1/4 w-[500px] h-[500px] rounded-full bg-[#2563EB]/10 blur-[130px] pointer-events-none" />
         <div className="absolute bottom-0 left-10 w-[450px] h-[450px] rounded-full bg-[#7C3AED]/10 blur-[120px] pointer-events-none" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-8 items-center">
             
             {/* Left Content */}
             <div className="max-w-2xl z-10">
-              <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EFF6FF] backdrop-blur-md border border-[#BFDBFE] text-xs font-semibold text-[#2563EB] mb-6">
-                <Sparkles className="w-3.5 h-3.5" />
-                <span className="tracking-widest">LEADERSHIP &amp; ENGINEERING CULTURE</span>
+              <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }} className="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full bg-[#EFF6FF] backdrop-blur-md border border-[#BFDBFE] text-[10px] sm:text-xs font-semibold text-[#2563EB] mb-5 sm:mb-6 max-w-full">
+                <Sparkles className="w-3.5 h-3.5 flex-shrink-0" />
+                <span className="tracking-wider sm:tracking-widest truncate">LEADERSHIP &amp; ENGINEERING CULTURE</span>
               </motion.div>
 
-              <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.08 }} className="text-3xl xs:text-4xl sm:text-6xl lg:text-7xl font-heading font-extrabold tracking-tight text-[#0F172A] mb-4 sm:mb-6 leading-[1.1] sm:leading-[1.05]">
+              <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.08 }} className="text-4xl sm:text-6xl lg:text-7xl font-heading font-extrabold tracking-tight text-[#0F172A] mb-4 sm:mb-6 leading-[1.08] sm:leading-[1.05]">
                 Executive <br />
                 <span className="bg-gradient-to-r from-[#2563EB] via-[#3B82F6] to-[#7C3AED] bg-clip-text text-transparent">Leadership.</span>
               </motion.h1>
 
-              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.16 }} className="text-base sm:text-lg text-[#64748B] leading-relaxed mb-10 max-w-lg">
+              <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.16 }} className="text-sm sm:text-lg text-[#64748B] leading-relaxed mb-8 sm:mb-10 max-w-lg">
                 Meet the visionary leaders and senior engineers driving strategic app development, enterprise cloud architecture, and high-velocity digital products.
               </motion.p>
 
@@ -322,13 +322,13 @@ export default function Team() {
 
       {/* 2. CEO SPOTLIGHT (Updated for Flutter App Dev) */}
       {ceo && (
-        <section className="relative py-20 lg:py-24 bg-[#F8FAFC]">
+        <section className="relative py-14 sm:py-20 lg:py-24 bg-[#F8FAFC]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center max-w-2xl mx-auto mb-16">
+            <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
               <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-xs font-bold text-[#2563EB] mb-3">
                 <Crown className="w-3.5 h-3.5" /><span>ABOUT THE FOUNDER</span>
               </div>
-              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-[#0F172A] tracking-tight">
+              <h2 className="text-2xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-[#0F172A] tracking-tight">
                 A Word From Our <span className="gradient-text">Founder</span>
               </h2>
             </div>
@@ -343,17 +343,17 @@ export default function Team() {
                     <MemberAvatar member={ceo} isCeo={true} />
                     {/* Clean border ring with NO dark gradient covering face */}
                     <div className="absolute inset-0 rounded-[1.8rem] ring-1 ring-inset ring-slate-900/10 pointer-events-none" />
-                    <div className="absolute bottom-4 inset-x-4 p-3 rounded-2xl bg-white/95 backdrop-blur-md border border-[#E2E8F0] shadow-xl flex items-center justify-between">
-                      <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#2563EB] to-[#00D2FF] flex items-center justify-center flex-shrink-0 shadow-md shadow-blue-500/20">
-                          <Crown className="w-5 h-5 text-white" />
+                    <div className="absolute bottom-3 inset-x-3 sm:bottom-4 sm:inset-x-4 p-2.5 sm:p-3 rounded-2xl bg-white/95 backdrop-blur-md border border-[#E2E8F0] shadow-xl flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+                        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-[#2563EB] to-[#00D2FF] flex items-center justify-center flex-shrink-0 shadow-md shadow-blue-500/20">
+                          <Crown className="w-4 h-4 sm:w-5 sm:h-5 text-white" />
                         </div>
-                        <div className="text-left truncate">
+                        <div className="text-left min-w-0">
                           <p className="text-[10px] font-bold tracking-widest text-[#2563EB] uppercase">Founder &amp; CEO</p>
                           <p className="text-sm font-heading font-extrabold text-[#0F172A] truncate">{ceo.name}</p>
                         </div>
                       </div>
-                      <ShieldCheck className="w-6 h-6 text-[#2563EB]" />
+                      <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6 text-[#2563EB] flex-shrink-0" />
                     </div>
                   </div>
                 </div>
@@ -382,8 +382,8 @@ export default function Team() {
                   <div className="grid grid-cols-3 gap-2 sm:gap-6 w-full text-center sm:text-left">
                     {[{ value: "10+", label: "Years Exp.", color: "#0F172A" }, { value: "100+", label: "Clients Served", color: "#0F172A" }, { value: "99.8%", label: "Success Rate", color: "#2563EB" }].map((s) => (
                       <div key={s.label}>
-                        <div className="text-lg xs:text-2xl sm:text-3xl font-heading font-extrabold" style={{ color: s.color }}>{s.value}</div>
-                        <div className="text-[11px] font-semibold text-[#64748B] uppercase tracking-wider">{s.label}</div>
+                        <div className="text-xl sm:text-3xl font-heading font-extrabold" style={{ color: s.color }}>{s.value}</div>
+                        <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748B] uppercase tracking-wider">{s.label}</div>
                       </div>
                     ))}
                   </div>
@@ -395,9 +395,9 @@ export default function Team() {
       )}
 
       {/* 3. TEAM INTRO */}
-      <section className="pb-8 bg-[#F8FAFC]">
+      <section className="pb-6 sm:pb-8 bg-[#F8FAFC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-[2rem] bg-white border border-[#E2E8F0] p-8 sm:p-12 shadow-sm max-w-5xl mx-auto relative overflow-hidden">
+          <div className="rounded-2xl sm:rounded-[2rem] bg-white border border-[#E2E8F0] p-6 sm:p-10 lg:p-12 shadow-sm max-w-5xl mx-auto relative overflow-hidden">
             <div className="absolute top-0 right-0 w-64 h-64 bg-[#2563EB]/5 rounded-full blur-3xl pointer-events-none" />
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EFF6FF] border border-[#BFDBFE] text-xs font-bold text-[#2563EB] mb-4">
               <Users className="w-3.5 h-3.5" /><span>ABOUT OUR TEAM</span>
@@ -413,10 +413,10 @@ export default function Team() {
       </section>
 
       {/* 4. TEAM CARDS (UPDATED ORDER) */}
-      <section className="py-16 bg-[#F8FAFC]">
+      <section className="py-12 sm:py-16 bg-[#F8FAFC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-14">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-[#0F172A] tracking-tight">
+          <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-14">
+            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-[#0F172A] tracking-tight">
               Our Engineering <span className="gradient-text">Specialists</span>
             </h2>
             <p className="text-sm sm:text-base text-[#64748B] mt-3">
@@ -424,36 +424,40 @@ export default function Team() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8 max-w-6xl mx-auto">
             {coreMembers.map((member, idx) => (
               <TeamCard key={member.id} member={member} index={idx} />
             ))}
 
-            {/* Growing Team Card */}
-            <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.55, delay: coreMembers.length * 0.08 }} className="group relative rounded-3xl overflow-hidden bg-[#0B1120] border border-[#1E293B] p-6 flex flex-col items-center justify-center text-center hover:-translate-y-2 transition-all duration-500 min-h-[400px]">
+            {/* Growing Team Card — spans full width cleanly under the 9-member 3x3 grid */}
+            <motion.div initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.55, delay: 0.15 }} className="sm:col-span-2 lg:col-span-3 group relative rounded-3xl overflow-hidden bg-[#0B1120] border border-[#1E293B] px-6 py-10 sm:px-10 sm:py-12 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left hover:-translate-y-1 transition-all duration-500">
               <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-[#2563EB]/10 via-transparent to-[#00D2FF]/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="relative z-10 flex flex-col items-center">
-                <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-[#2563EB] to-[#00D2FF] flex items-center justify-center text-white mb-5 shadow-lg shadow-blue-500/30 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+              <div className="relative z-10 flex flex-col md:flex-row items-center gap-5 sm:gap-7">
+                <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-[#2563EB] to-[#00D2FF] flex items-center justify-center text-white shadow-lg shadow-blue-500/30 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500 flex-shrink-0">
                   <Users className="w-8 h-8" />
                 </div>
-                <AnimatedCounterBadge target={10} />
-                <h4 className="font-heading font-extrabold text-base text-white mt-2 mb-1">Growing Team</h4>
-                <p className="text-xs text-[#94A3B8] max-w-[220px] leading-relaxed mb-5">Specialized Engineers &amp; Modern Developers</p>
-                <Link to="/contact" className="inline-flex items-center gap-1.5 text-xs font-bold text-[#00D2FF] group-hover:text-white transition-colors">
-                  <span>Join Our Mission</span><ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-                </Link>
+                <div className="flex flex-col md:flex-row items-center gap-3 md:gap-6">
+                  <AnimatedCounterBadge target={10} />
+                  <div>
+                    <h4 className="font-heading font-extrabold text-xl text-white mb-1">Growing Team</h4>
+                    <p className="text-sm text-[#94A3B8] max-w-md leading-relaxed">Specialized Engineers, Modern Developers &amp; Growth Leaders</p>
+                  </div>
+                </div>
               </div>
+              <Link to="/contact" className="relative z-10 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/10 hover:bg-[#00D2FF] border border-white/20 hover:border-[#00D2FF] text-sm font-bold text-white transition-all duration-300 flex-shrink-0">
+                <span>Join Our Mission</span><ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </Link>
             </motion.div>
           </div>
         </div>
       </section>
 
       {/* 5. VALUES */}
-      <section className="py-20 bg-white border-t border-[#E2E8F0]">
+      <section className="py-14 sm:py-20 bg-white border-t border-[#E2E8F0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-16">
+          <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-16">
             <span className="text-xs font-bold uppercase tracking-widest text-[#2563EB] bg-[#EFF6FF] px-3 py-1 rounded-full border border-[#BFDBFE]">OUR VALUES</span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-[#0F172A] tracking-tight mt-4">
+            <h2 className="text-2xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-[#0F172A] tracking-tight mt-4">
               What Drives <span className="gradient-text">Our Team</span>
             </h2>
             <p className="text-sm sm:text-base text-[#64748B] mt-3">
@@ -461,12 +465,12 @@ export default function Team() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 max-w-6xl mx-auto">
             {values.map((val, idx) => {
               const Icon = val.icon;
               return (
-                <motion.div key={idx} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: idx * 0.08 }} className="group relative rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] hover:border-[#CBD5E1] hover:bg-white hover:shadow-xl transition-all duration-300 p-7 flex items-start gap-5">
-                  <div className="text-4xl font-heading font-black opacity-20 group-hover:opacity-100 transition-opacity duration-300 flex-shrink-0" style={{ color: val.accent }}>{val.number}</div>
+                <motion.div key={idx} initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.5, delay: idx * 0.08 }} className="group relative rounded-2xl bg-[#F8FAFC] border border-[#E2E8F0] hover:border-[#CBD5E1] hover:bg-white hover:shadow-xl transition-all duration-300 p-5 sm:p-7 flex items-start gap-3.5 sm:gap-5">
+                  <div className="text-2xl sm:text-4xl font-heading font-black opacity-20 group-hover:opacity-100 transition-opacity duration-300 flex-shrink-0" style={{ color: val.accent }}>{val.number}</div>
                   <div className="flex-1">
                     <div className="flex items-center gap-2.5 mb-2">
                       <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0" style={{ backgroundColor: `${val.accent}15`, color: val.accent }}>
