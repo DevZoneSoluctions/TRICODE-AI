@@ -431,7 +431,7 @@ export const teamMembers = [
   {
     id: "abdullah",
     name: "M Abdullah Khalid",
-    role: "Marketing",
+    role: "Marketing Manager",
     department: "Growth & Brand Strategy",
     isLeader: false,
     bio: "Creative marketing specialist focused on brand growth, digital outreach, and audience engagement to strengthen TRICODE's market presence.",
@@ -445,7 +445,7 @@ export const teamMembers = [
   {
     id: "asma",
     name: "Asma Azam",
-    role: "Marketing",
+    role: "Marketing Manager",
     department: "Growth & Brand Strategy",
     isLeader: false,
     bio: "Strategic marketing specialist driving brand growth, digital campaigns, and audience engagement to expand TRICODE's reach.",
@@ -459,7 +459,7 @@ export const teamMembers = [
   {
     id: "bushra",
     name: "Bushra Rasheed",
-    role: "Marketing",
+    role: "Marketing Manager",
     department: "Growth & Brand Strategy",
     isLeader: false,
     bio: "Results-focused marketing specialist supporting digital outreach, content positioning, and client engagement for TRICODE.",
