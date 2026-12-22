@@ -1,140 +1,33 @@
-<div align="center">
-
 # TRICODE AI Technologies
 
-**Engineering the Future of Intelligent Systems**
+Official website for **TRICODE AI Technologies** — building mobile apps, modern web platforms, AI solutions, and e-commerce experiences.
 
-Official website for **TRICODE AI Technologies** — a software engineering and digital product studio building mobile apps, modern web platforms, AI automation systems, and e-commerce solutions.
+## Tech Stack
 
-![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white)
+- React 19 & Vite 8
+- Tailwind CSS 4
+- React Router & Motion
+- Vercel Serverless Functions (`/api/contact`) with Nodemailer
 
-</div>
-
----
-
-## ✨ Features
-
-- **Modern Multi-Page Experience** — Home, Projects, Services, Team, and Contact pages powered by React Router.
-- **Interactive UI & Motion** — Smooth scroll reveals, 3D tilt team cards, animated counters, and micro-interactions using `motion` and `lucide-react`.
-- **Responsive Design** — Optimized across desktop, tablet, and mobile devices with a slide-in mobile navigation drawer.
-- **Serverless Contact API** — Vercel serverless endpoint (`/api/contact`) powered by Nodemailer to deliver contact form inquiries via email.
-- **Showcase Sections** — Hero, Tech Strip, Services Preview, Process Workflow, Projects Preview, Collaborations, and Contact CTA.
-- **Team Directory** — Founder spotlight and specialist team cards with bundled assets for reliable loading in both dev and production.
-
----
-
-## 🛠️ Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend** | React 19, Vite 8, React Router 7 |
-| **Styling** | Tailwind CSS 4 (`@tailwindcss/vite`) |
-| **Animations & UI** | Motion, Lucide React, Canvas Confetti |
-| **Backend / API** | Vercel Serverless Functions (`/api/contact`), Nodemailer |
-| **Linting & Deploy** | Oxlint, Vercel, GitHub Pages (`gh-pages`) |
-
----
-
-## 📁 Project Structure
-
-```text
-TRICODE/
-├── api/
-│   └── contact.js          # Vercel serverless contact form handler (Nodemailer)
-├── public/
-│   ├── favicon.png
-│   └── images/
-│       ├── collaborations/ # Partner logos & collaboration visuals
-│       ├── projects/       # Project showcase assets
-│       └── team/           # Team member photos
-├── src/
-│   ├── assets/             # Bundled logos, favicon, and ES-imported team images
-│   ├── components/         # Navbar, Footer, Buttons, Cards, Loader, ScrollToTop
-│   ├── data/
-│   │   └── siteData.js     # Centralized config for services, projects, process & team
-│   ├── pages/              # Home, Projects, Services, Team, Contact
-│   ├── sections/           # Hero, TechStrip, Previews, Process, Collaborations, CTA
-│   ├── App.jsx             # Route definitions & layout shell
-│   ├── index.css           # Tailwind CSS & global styles
-│   └── main.jsx            # App entry point
-├── index.html
-├── package.json
-├── vercel.json             # Vercel routing & CORS headers config
-└── vite.config.js          # Vite configuration
-```
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- **Node.js** `>= 18`
-- **npm** `>= 9`
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/DevZoneSolutions/TRICODE-AI.git
-cd TRICODE-AI
-```
-
-### 2. Install Dependencies
+## Run Locally
 
 ```bash
 npm install
-```
-
-### 3. Configure Environment Variables
-
-For the contact form email API (`/api/contact`), create a local `.env` or `.env.local` file (based on `.env.example` if present) and provide your SMTP credentials.
-
-> **Note:** Never commit `.env` or `.env.local` files to GitHub — they are already ignored in `.gitignore`.
-
-### 4. Start the Development Server
-
-```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite (typically `http://localhost:5173`).
+> Add your SMTP credentials in `.env.local` for the contact form API (never commit `.env` files).
 
----
+## Build & Deploy
 
-## 📜 Available Scripts
+```bash
+npm run build     # Production build
+npm run preview   # Preview build locally
+npm run deploy    # Deploy to GitHub Pages
+```
 
-| Command | Description |
-| :--- | :--- |
-| `npm run dev` | Start the Vite development server |
-| `npm run build` | Build the production bundle into `dist/` |
-| `npm run preview` | Preview the production build locally |
-| `npm run lint` | Run Oxlint across the codebase |
-| `npm run build:gh` | Build with `--base=/TRICODE-AI/` for GitHub Pages |
-| `npm run deploy` | Deploy `dist/` to GitHub Pages via `gh-pages` |
+## Contact
 
----
-
-## 🌐 Deployment
-
-- **Vercel:** Connect the repository to Vercel and configure the contact API environment variables in **Project Settings → Environment Variables**. `vercel.json` handles `/api/*` routing and SPA fallbacks automatically.
-- **GitHub Pages:** Run `npm run deploy` to build and publish static frontend assets to the `gh-pages` branch.
-
----
-
-## 📬 Contact
-
-- **Email:** tricodeaitechnologies@gmail.com
-- **Phone:** +92 311 4569115
-- **Location:** Opposite to Wapda, Bahawalnagar, Punjab, Pakistan
-
----
-
-<div align="center">
-
-Built with ❤️ by **TRICODE AI Technologies**
-
-</div>
+- Email: tricodeaitechnologies@gmail.com
+- Phone: +92 311 4569115
+- Location: Bahawalnagar, Punjab, Pakistan
